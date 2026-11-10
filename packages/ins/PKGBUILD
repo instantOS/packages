@@ -1,6 +1,6 @@
 # Maintainer: paperbenni <paperbenni@gmail.com>
 pkgname=ins
-pkgver=0.14.23
+pkgver=0.14.24
 pkgrel=1
 pkgdesc="A powerful command-line tool for managing dotfiles, system diagnostics, and instantOS configurations"
 arch=('x86_64')
@@ -27,8 +27,8 @@ source=(
     'ins-welcome.desktop'
 )
 sha256sums=(
-    'd385993c73100c3181a93e8d3004cacc7e9a667fa12a8281282886d13d95c287'
-    '547454fc2eaef2f046005ac4940516927470f5269c4e0238be8dde10f53ffad0'
+    'b2003dcec4112ff1bf72f534b0583e83c3c6469ddbbf6b16983e74fe301851de'
+    '7b4e4b6404feaf69008f1a6c43f702439d16859081a72867ef01f099a40ba127'
     '8a519163986b1a5f92462790e2fd1c04dec777581f74adc8cc75a4d1d7726bfa'
 )
 
