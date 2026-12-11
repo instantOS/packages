@@ -1,6 +1,6 @@
 # Maintainer: instantOS <hello@instantos.io>
 pkgname=instantwm
-pkgver=0.7.0
+pkgver=0.10.0
 pkgrel=2
 pkgdesc="A tiling window manager for X11 and Wayland"
 arch=('x86_64')
@@ -49,8 +49,8 @@ source=(
     "$pkgname-x86_64-unknown-linux-gnu-v$pkgver.tgz::https://github.com/instantOS/instantWM/releases/download/v$pkgver/instantwm-x86_64-unknown-linux-gnu-v$pkgver.tgz"
 )
 sha256sums=(
-    '9771d20552032d9d9bd1121d0362760b0685ab9d96e4b580497341aa7c0629e0'
-    'fa157627ff305868c051c1e16f6cd0f45d6509f008799848a768b25c35e8ac83'
+    '07ab219afec9e343e3253eb2e13b0050d6d4411763d2673a4cf4a013a386faf6'
+    'ea96138da458dd0cf76e8d89951a50c5539105c615d631c0a469ada9bb6f9667'
 )
 
 package() {

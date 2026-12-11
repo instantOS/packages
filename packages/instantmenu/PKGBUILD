@@ -1,6 +1,6 @@
 # Maintainer: instantOS <hello@instantos.io>
 pkgname=instantmenu
-pkgver=5.2.0
+pkgver=5.2.4
 # The old C version used a date-based pkgver (e.g. 202105271846), which sorts
 # above semver. Epoch 1 lets existing installs upgrade in place.
 epoch=1
@@ -22,8 +22,8 @@ source=(
     "$pkgname-x86_64-unknown-linux-gnu-v$pkgver.tgz::https://github.com/instantOS/instantMENU/releases/download/v$pkgver/instantmenu-x86_64-unknown-linux-gnu-v$pkgver.tgz"
 )
 sha256sums=(
-    '16e480402febdf07b80b097005a9a6b0c6759538ba9866de0f9be49939388fa0'
-    '2c54a7e01e13875c5291ce4fa7e4eb086a6cc67a257694b319191beb91b516ad'
+    'f4a92003aed7d724170c6bdb85a700b024e37edc056f9aa13dfd4b32b2061a0a'
+    'e6f8f965ce1367c0742e45ab3a8a2bf1bc9f0d6a4dda70c63ed01fd168da957d'
 )
 
 package() {
